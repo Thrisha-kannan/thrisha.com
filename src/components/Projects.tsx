@@ -19,6 +19,17 @@ const projects = [
     url: "https://usecorner.io",
   },
   {
+    title: "QuickOff Timers",
+    description:
+      "A countdown timer app built using Remix",
+    tags: [
+      "Remix",
+      "GraphQL",
+      "Shopify",
+    ],
+    url: "https://apps.shopify.com/quick-off-timers",
+  },
+  {
     title: "Cravings",
     description:
       "A food discovery platform helping users find their next favorite restaurant. Built with React, Node.js, and PostgreSQL. Serving 50,000+ active users.",

@@ -13,6 +13,16 @@ const experiences = [
     icon: Briefcase,
   },
   {
+    company: "QuickOff Timers",
+    year: "2025-present",
+    role: "Founder & CTO",
+    product: "Countdown Timer App",
+    description:
+      "Published in Shopify App Store recently.",
+    icon: Briefcase,
+    highlight: true,
+  },
+  {
     company: "Cravings",
     year: "2022-present",
     role: "Founder & CTO",
